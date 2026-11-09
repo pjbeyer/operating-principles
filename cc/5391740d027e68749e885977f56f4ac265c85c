@@ -1,0 +1,21 @@
+release-please-config.json
+  s_12ff5c4d740cec::t_231b0b6e9e15ec 9
+PRINCIPLES.md
+  s_12ff5c4d740cec::t_7b01a90e99c2b3 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "cc5391740d027e68749e885977f56f4ac265c85c",
+  "prompts": {},
+  "sessions": {
+    "s_12ff5c4d740cec": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261107_055803_1a6c61fd",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
