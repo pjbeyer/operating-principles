@@ -1,0 +1,21 @@
+PRINCIPLES.md
+  s_12ff5c4d740cec::t_cdcffa45cff2d9 389
+CHANGELOG.md
+  s_12ff5c4d740cec::t_3aab4ce6a8f9af 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "33a7d440d51c1b73822295e9e229a5c64d588eb9",
+  "prompts": {},
+  "sessions": {
+    "s_12ff5c4d740cec": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261107_055803_1a6c61fd",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
