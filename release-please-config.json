@@ -6,7 +6,7 @@
       "include-component-in-tag": false,
       "changelog-path": "CHANGELOG.md",
       "extra-files": [
-        "PRINCIPLES.md"
+        {"type": "generic", "path": "PRINCIPLES.md"}
       ]
     }
   }
