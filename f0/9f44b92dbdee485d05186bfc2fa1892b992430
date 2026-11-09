@@ -1,0 +1,19 @@
+.beads/metadata.json
+  s_12ff5c4d740cec::t_51b4cf485df459 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "f09f44b92dbdee485d05186bfc2fa1892b992430",
+  "prompts": {},
+  "sessions": {
+    "s_12ff5c4d740cec": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261107_055803_1a6c61fd",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
