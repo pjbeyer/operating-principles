@@ -1,0 +1,14 @@
+.beads/metadata.json
+  h_c5be3b3dad7ca8 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "a9676ab83aa8d7c570145e7ce5a06d53c471890b",
+  "prompts": {},
+  "humans": {
+    "h_c5be3b3dad7ca8": {
+      "author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
