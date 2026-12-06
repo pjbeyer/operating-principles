@@ -1,6 +1,6 @@
 # Phil's Operating Principles — a personal specification
 
-**Spec version: 0.5.0** <!-- x-release-please-version --> · Status: pre-1.0 active draft · Canonical source of record (see *Status & canonical home* below)
+**Spec version: 0.6.0** <!-- x-release-please-version --> · Status: pre-1.0 active draft · Canonical source of record (see *Status & canonical home* below)
 
 This document is a **specification for how Phil's entire system of work should operate.** It is not documentation *about* a tool — it is the source specification that tools, devices, services, apps, agents, and even employment positions are expected to **conform to**. When Phil configures an AI agent, sets up a workstation, adopts a service, or evaluates a job, the question is: *does it operate the way this spec describes?*
 

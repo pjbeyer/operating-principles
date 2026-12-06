@@ -4,6 +4,15 @@ All notable changes to the Operating Principles spec are recorded here. The proj
 
 This repo uses **Release Please** for managed release PRs, changelog maintenance, and tags going forward.
 
+## [0.6.0](https://github.com/pjbeyer/operating-principles/compare/v0.5.0...v0.6.0) (2026-12-06)
+
+
+### Features
+
+* **spec:** add agent operations safeguards ([7aa4dd5](https://github.com/pjbeyer/operating-principles/commit/7aa4dd505e7d16fcd90a29668a51402022f9a40d))
+* **spec:** require templates for recurring content ([ae4edb7](https://github.com/pjbeyer/operating-principles/commit/ae4edb76e2fc7112a171adab1a52379bbc234b14))
+* **spec:** add incident management principles ([91b4a93](https://github.com/pjbeyer/operating-principles/commit/91b4a9334bbe088f82a92918118a891678195f7f))
+
 ## [0.5.0](https://github.com/pjbeyer/operating-principles/compare/v0.4.0...v0.5.0) (2026-06-21)
 
 
