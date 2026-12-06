@@ -31,9 +31,11 @@ Implementations are **downstream projections** of this spec. Wherever the conten
 
 This repo uses **Release Please** as the lightweight managed release process.
 
-- Conventional Commit messages drive Release Please's release PR.
-- Release Please maintains changelog/tag state going forward.
-- Manual edits to `CHANGELOG.md` are acceptable when curating pre-1.0 history, but future release entries should normally flow through Release Please.
+- If you squash a release-worthy change, use a Conventional Commit for the final squash subject. Release Please reads the commits that land on `main`, not the original branch.
+- Let Release Please open the release PR. Keep its generated body intact and don't bump the manifest by hand to recover a missing release PR.
+- Before merging the release PR, check that its notes describe the spec diff from the last published tag and that the changelog, manifest, and spec header agree on the new version.
+- After merging, verify the remote tag points to the intended commit and a GitHub release exists. A green workflow alone does not prove publication. Propagate the tagged spec to downstream bindings only after those checks pass.
+- Edit `CHANGELOG.md` by hand only to correct pre-1.0 history after publication. Leave new release entries, the manifest, and the spec version to Release Please. Don't move published tags.
 
 ## Versioning
 

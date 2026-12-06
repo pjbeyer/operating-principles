@@ -4,25 +4,15 @@ All notable changes to the Operating Principles spec are recorded here. The proj
 
 This repo uses **Release Please** for managed release PRs, changelog maintenance, and tags going forward.
 
-## [0.7.0](https://github.com/pjbeyer/operating-principles/compare/v0.6.0...v0.7.0) (2026-12-06)
-
-
-### Features
-
-* establish Operating Principles spec v1.0.0 (source of record) ([881bfeb](https://github.com/pjbeyer/operating-principles/commit/881bfebf0d212aaf77d5b002aaf997279c3a9ffd))
-* spec v1.1.0 — reconcile parallel codifications + domain-examination method ([c7346ef](https://github.com/pjbeyer/operating-principles/commit/c7346eff0ba76eafb0ad9af372d8a53788006db0))
-* **spec:** add data quality & integrity (v0.4.0) ([5f8a832](https://github.com/pjbeyer/operating-principles/commit/5f8a8327cfc9f5cbb86e000e9e14c039dee567ce))
-* **spec:** adopt pre-v1 operating model ([276103f](https://github.com/pjbeyer/operating-principles/commit/276103f8575d3721df3a4dd9a01fdd3035fd50c8))
-* **spec:** adopt pre-v1 operating model ([e45249f](https://github.com/pjbeyer/operating-principles/commit/e45249febf36d2b5a7940384a5f1fa40363a86fc))
-
-## [0.6.0](https://github.com/pjbeyer/operating-principles/compare/v0.5.0...v0.6.0) (2026-12-06)
-
+## [0.7.0](https://github.com/pjbeyer/operating-principles/compare/v0.5.0...v0.7.0) (2026-12-06)
 
 ### Features
 
-* **spec:** add agent operations safeguards ([7aa4dd5](https://github.com/pjbeyer/operating-principles/commit/7aa4dd505e7d16fcd90a29668a51402022f9a40d))
-* **spec:** require templates for recurring content ([ae4edb7](https://github.com/pjbeyer/operating-principles/commit/ae4edb76e2fc7112a171adab1a52379bbc234b14))
-* **spec:** add incident management principles ([91b4a93](https://github.com/pjbeyer/operating-principles/commit/91b4a9334bbe088f82a92918118a891678195f7f))
+* **Recurring content:** Require canonical, versioned templates for recurring deliverables (§10). The former §§10–20 are now §§11–21; update downstream references.
+* **Agent operations:** Add safeguards for instruction integrity, least authority, scope fidelity, auditability, bounded autonomy, and reversible actions. Require a conformance self-audit at closeout and re-establish conformance downstream after spec changes.
+* **Incident management:** Add a domain section on preparation, response roles, severity, containment, communications, and blameless review. Incident closeout requires verified completion of follow-up actions.
+
+These changes landed in [PR #8](https://github.com/pjbeyer/operating-principles/pull/8). [PR #9](https://github.com/pjbeyer/operating-principles/pull/9) recorded version 0.6.0, but no tag or release was published for it. This is the first published release containing those changes.
 
 ## [0.5.0](https://github.com/pjbeyer/operating-principles/compare/v0.4.0...v0.5.0) (2026-06-21)
 
