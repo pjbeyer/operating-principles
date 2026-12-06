@@ -1,0 +1,19 @@
+PRINCIPLES.md
+  s_9336b552ef92b9::t_6373892c8f3843 179-187,193,199,207,220,232,234,242,252,258,264,276,292,314,316,370,372-373,375,406,429,498-499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "ae4edb76e2fc7112a171adab1a52379bbc234b14",
+  "prompts": {},
+  "sessions": {
+    "s_9336b552ef92b9": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261205_191046_01eb13",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
