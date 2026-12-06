@@ -1,0 +1,19 @@
+.github/workflows/release-please.yml
+  s_9336b552ef92b9::t_cf856acaa5d7cf 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "803a80155683527b379f8de240dfc8c4f431d6f9",
+  "prompts": {},
+  "sessions": {
+    "s_9336b552ef92b9": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261205_191046_01eb13",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
